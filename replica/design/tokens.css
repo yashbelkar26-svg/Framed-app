@@ -1,0 +1,57 @@
+/* Design tokens — Framed clone (dark camera app)
+   Generated from replica/design/tokens.json.
+   Components use these via Tailwind theme, never raw hex. */
+
+:root {
+  --color-bg: #000000;
+  --color-surface: #141414;
+  --color-border: #2a2a2a;
+  --color-border-input: #8e8e8e;
+  --color-text: #ffffff;
+  --color-text-muted: #a8a8a8;
+  --color-accent: #1d4ed8;
+  --color-on-accent: #ffffff;
+  --color-danger: #ef4444;
+  --color-success: #22c55e;
+
+  --font-sans: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --type-xs: 12px / 16px;
+  --type-sm: 14px / 20px;
+  --type-base: 16px / 24px;
+  --type-lg: 20px / 28px;
+  --type-xl: 28px / 34px;
+  --type-display: 40px / 44px;
+
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgba(0,0,0,.4), 0 1px 3px rgba(0,0,0,.6);
+  --shadow-pop: 0 12px 32px rgba(0,0,0,.5);
+
+  --motion-fast: 120ms;
+  --motion-base: 200ms;
+  --motion-ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+/* Tailwind mapping (tailwind.config.js)
+   theme.extend.colors   -> bg, surface, border, border-input, text, text-muted,
+                              accent, on-accent, danger, success
+   theme.extend.fontSize -> xs, sm, base, lg, xl, display (with lineHeight)
+   theme.extend.spacing  -> space array
+   theme.extend.borderRadius -> radius values
+   theme.extend.animation / transitionDuration -> motion values
+*/
