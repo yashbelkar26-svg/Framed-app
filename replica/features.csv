@@ -1,0 +1,26 @@
+feature,area,priority,original,clone,notes
+Camera permission on first launch,onboarding,must,yes,yes,runtime prompt via expo-camera
+Live camera viewfinder,camera,must,yes,yes,CameraView + thirds grid + flash + flip
+Scan composition finder (AI suggests frame),camera,must,yes,partial,heuristic guidance cycle; on-device model not wired
+Frame guidance overlay (where to move),camera,must,yes,yes,FrameOverlay prompts move left/right/up/down/hold
+Tap to capture photo,camera,must,yes,yes,shutter takes 0.9 JPEG
+Review captured photo before saving,camera,must,yes,yes,S04 retake or develop
+Apply film look/post-processing,develop,must,yes,partial,look stored as metadata + preview tint; no pixel bake
+Grain slider,develop,must,yes,partial,preview overlay only
+Halation slider,develop,must,yes,partial,preview overlay only
+Light leak slider,develop,must,yes,partial,preview overlay only
+Contact sheet gallery,gallery,must,yes,yes,3-column FlatList
+Photo grid with thumbnails,gallery,must,yes,yes,with favourite badge
+Tap photo to view full screen,gallery,must,yes,yes,S07
+Save processed photo to gallery,export,must,yes,yes,expo-media-library save
+Settings (default look save resolution),settings,should,yes,yes,S08 defaults grid haptics keep-originals
+Favorite / star a photo,gallery,should,yes,yes,toggle + Starred filter
+Delete a photo from gallery,gallery,should,yes,yes,confirm modal removes record
+Before/after toggle while editing,develop,should,yes,yes,hides look overlays
+Undo last edit,develop,should,yes,no,"edit sessions are recorded, no undo control yet"
+Share photo to other apps,export,should,yes,yes,expo-sharing sheet
+Android waitlist signup,marketing,could,yes,no,not needed in a local build
+Export at custom resolution,export,could,yes,no,save resolution setting exists; export not resized yet
+Batch edit multiple photos,gallery,could,no,no,original does not have it either
+Social feed / community,social,skip,yes,no,their photographer network is not part of the product
+iCloud Photo sync,integrations,skip,yes,no,"iOS-only, replaced by device-local storage"
