@@ -1,0 +1,14 @@
+// Skip Metro bundling inside Gradle.
+// The Hermes bytecode bundle is already at
+//   android/app/src/main/assets/index.android.bundle
+// so mergeReleaseAssets will package it as-is.
+//
+// Usage:  adev ./gradlew assembleRelease -I no-bundle.gradle --console=plain
+// (Do NOT use `-x createBundleReleaseJsAndAssets`; excluding that task breaks
+// Gradle's finalizedBy wiring.)
+
+allprojects {
+    tasks.matching { it.name == 'createBundleReleaseJsAndAssets' }.configureEach {
+        enabled = false
+    }
+}
